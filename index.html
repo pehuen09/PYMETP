@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoresV8 Argentina | Ingeniería y Rectificación de Motores</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">⚙</span>
+        <span class="logo-text">MOTORES<strong>PRO</strong></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#catalogo">Motores</a>
+        <a href="fotos.html">Galería de Fotos</a>
+        <a href="#contacto" class="btn-nav">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <img src="imagenes/motor-v8.jpg" alt="Motor V8 de alto rendimiento" class="hero-bg" />
+    <div class="container hero-content">
+      <span class="badge">PYME INDUSTRIAL AUTOMOTRIZ • DESDE 2004</span>
+      <h1>POTENCIA, PRECISIÓN Y CONFIABILIDAD EN CADA CILINDRO</h1>
+      <p>
+        Fabricación, rectificación integral y potenciación de motores nafteros y diésel para vehículos particulares, utilitarios y competición.
+      </p>
+      <div class="hero-actions">
+        <a href="#catalogo" class="btn btn-primary">Ver Catálogo de Motores</a>
+        <a href="fotos.html" class="btn btn-outline">Ver Taller en Fotos</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="22">0</span><span>+</span>
+          <p>Años de trayectoria</p>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="1850">0</span><span>+</span>
+          <p>Motores entregados</p>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="100">0</span><span>%</span>
+          <p>Garantía en banco de pruebas</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">NUESTRA ESPECIALIDAD</span>
+        <h2>SERVICIOS INTEGRALES PARA TU MOTOR</h2>
+        <p>Contamos con maquinaria CNC de última generación y técnicos especializados en mecánica de precisión.</p>
+      </div>
+      <div class="services-grid">
+        <article class="card service-card">
+          <div class="card-icon">🔧</div>
+          <h3>Rectificación Completa</h3>
+          <p>Alesado y bruñido de cilindros, rectificación de cigüeñales, planos de block y tapas de cilindro con tolerancias milimétricas.</p>
+        </article>
+        <article class="card service-card">
+          <div class="card-icon">⚡</div>
+          <h3>Armado y Potenciación</h3>
+          <p>Ensamblado de motores de calle y alto rendimiento con pistones forjados, bielas reforzadas y balanceo dinámico.</p>
+        </article>
+        <article class="card service-card">
+          <div class="card-icon">📊</div>
+          <h3>Diagnóstico y Banco de Pruebas</h3>
+          <p>Control de compresión, presión de aceite, inyección electrónica y testeo real en dinamómetro antes de la entrega.</p>
+        </article>
+        <article class="card service-card">
+          <div class="card-icon">🛠️</div>
+          <h3>Venta de Motores Semiarmados</h3>
+          <p>Blocks armados listos para instalar con garantía escrita y entrega inmediata para flotas, talleres y particulares.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="catalogo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">LÍNEA DE PRODUCTOS</span>
+        <h2>MOTORES DESTACADOS</h2>
+        <p>Seleccioná una categoría para conocer nuestras configuraciones más solicitadas.</p>
+      </div>
+
+      <div class="filter-tabs" id="engineFilters">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="nafta">Nafteros</button>
+        <button class="filter-btn" data-filter="diesel">Diésel</button>
+        <button class="filter-btn" data-filter="competicion">Competición</button>
+      </div>
+
+      <div class="engines-grid" id="enginesGrid">
+        <article class="engine-card" data-category="competicion">
+          <img src="imagenes/motor-v8.jpg" alt="Motor V8 5.0 Performance" />
+          <div class="engine-body">
+            <span class="engine-badge">Competición</span>
+            <h3>Bloque V8 5.0L Twin-Cam</h3>
+            <p>460 HP • Cigüeñal de acero forjado, tapas de aluminio CNC y cárter tabicado.</p>
+            <div class="engine-footer">
+              <span class="price">Consultar stock</span>
+              <a href="#contacto" class="btn-link">Solicitar ficha →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="engine-card" data-category="nafta">
+          <img src="imagenes/auto-turbo.jpg" alt="Motor 2.0 Turbo Inyección Directa" />
+          <div class="engine-body">
+            <span class="engine-badge">Naftero</span>
+            <h3>Motor 2.0L 16V Turbo</h3>
+            <p>240 HP • Ideal para sedanes deportivos y proyectos track-day. Incluye turbo e intercooler.</p>
+            <div class="engine-footer">
+              <span class="price">Entrega inmediata</span>
+              <a href="#contacto" class="btn-link">Solicitar ficha →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="engine-card" data-category="diesel">
+          <img src="imagenes/rectificacion-piezas.jpg" alt="Motor 2.8 Turbo Diésel" />
+          <div class="engine-body">
+            <span class="engine-badge">Diésel</span>
+            <h3>Motor 2.8L Common-Rail</h3>
+            <p>204 HP • Alto torque para pick-ups y utilitarios de trabajo pesado. Garantía de 12 meses.</p>
+            <div class="engine-footer">
+              <span class="price">Recambio disponible</span>
+              <a href="#contacto" class="btn-link">Solicitar ficha →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="taller-preview">
+    <div class="container split-layout">
+      <div class="split-image">
+        <img src="imagenes/mecanicos-taller.jpg" alt="Equipo técnico trabajando en taller" />
+      </div>
+      <div class="split-text">
+        <span class="section-tag">NUESTRO TALLER</span>
+        <h2>INGENIERÍA APLICADA POR ESPECIALISTAS</h2>
+        <p>
+          En <strong>MotoresPro</strong> combinamos la experiencia artesanal de nuestros mecánicos con instrumentos de medición digital de alta precisión. Cada pieza es verificada antes, durante y después del ensamblado.
+        </p>
+        <ul class="check-list">
+          <li>Repuestos originales y componentes forjados certificados</li>
+          <li>Seguimiento fotográfico paso a paso de tu reparación</li>
+          <li>Asesoramiento técnico directo sin intermediarios</li>
+        </ul>
+        <a href="fotos.html" class="btn btn-primary">Explorar Galería de Fotos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="contacto">
+    <div class="container contact-wrapper">
+      <div class="contact-info">
+        <span class="section-tag">CONTACTO DIRECTO</span>
+        <h2>PEDÍ TU PRESUPUESTO</h2>
+        <p>Completá el formulario con los datos de tu vehículo o proyecto y un asesor técnico te responderá a la brevedad.</p>
+        <div class="info-items">
+          <p><strong>📍 Planta Industrial:</strong> Av. Industrial 2450, Parque Automotor</p>
+          <p><strong>📞 Teléfono / WhatsApp:</strong> +54 11 4589-3210</p>
+          <p><strong>✉️ Correo:</strong> presupuestos@motorespro.com.ar</p>
+          <p><strong>🕒 Horarios:</strong> Lunes a Viernes de 8:00 a 18:00 hs</p>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="nombre">Nombre y Apellido</label>
+          <input type="text" id="nombre" required placeholder="Ej: Juan Pérez" />
+        </div>
+        <div class="form-group">
+          <label for="email">Correo Electrónico</label>
+          <input type="email" id="email" required placeholder="juan@ejemplo.com" />
+        </div>
+        <div class="form-group">
+          <label for="tipoServicio">Servicio o Motor de Interés</label>
+          <select id="tipoServicio">
+            <option value="Rectificación completa">Rectificación completa</option>
+            <option value="Compra de motor armado">Compra de motor armado</option>
+            <option value="Potenciación / Competición">Potenciación / Competición</option>
+            <option value="Diagnóstico en banco">Diagnóstico en banco</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Detalles del vehículo o consulta</label>
+          <textarea id="mensaje" rows="4" required placeholder="Indicá marca, modelo, año y cilindrada..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Enviar Consulta</button>
+        <p class="form-feedback" id="formFeedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 <strong>MOTORESPRO S.R.L.</strong> — Todos los derechos reservados.</p>
+      <a href="fotos.html">Ir a la Galería de Imágenes →</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
